@@ -1,0 +1,93 @@
+{
+  "nav": {
+    "home": "Home",
+    "rooms": "Rooms",
+    "services": "Services",
+    "spa": "Spa",
+    "contact": "Contact",
+    "book": "Book Now"
+  },
+  "hero": {
+    "welcome": "Welcome to",
+    "subtitle": "Excellence in every detail, comfort in every moment. Immerse yourself in the atmosphere of luxury in the heart of Bishkek.",
+    "view_rooms": "View Rooms",
+    "our_spa": "Our Spa"
+  },
+  "about": {
+    "tag": "About Us",
+    "title": "History and Traditions of Hospitality",
+    "p1": "Astor Hotel & Spa is not just a place to sleep, it is a space where history, modern design and impeccable service meet. Located in a quiet area of Bishkek, our hotel offers a unique combination of privacy and proximity to the main attractions of the capital.",
+    "p2": "We take pride in our attention to detail — from luxurious linens to unique treatments in our spa center. Our goal is to make your stay in Kyrgyzstan unforgettable.",
+    "stat1_value": "14",
+    "stat1_label": "Exclusive Rooms",
+    "stat2_value": "24/7",
+    "stat2_label": "Service & Support"
+  },
+  "rooms": {
+    "tag": "Accommodation",
+    "title": "Rooms & Suites",
+    "from": "from",
+    "view_all": "View All Options",
+    "room1": {
+      "title": "Standard Double",
+      "desc": "A cozy and elegant room for a perfect rest after a busy day.",
+      "size": "25 m²",
+      "guests": "2 persons",
+      "beds": "2 single beds"
+    },
+    "room2": {
+      "title": "Deluxe Double",
+      "desc": "Spacious room with exquisite interior and a King-size bed.",
+      "size": "30 m²",
+      "guests": "2 persons",
+      "beds": "1 King-size"
+    },
+    "room3": {
+      "title": "Superior Suite",
+      "desc": "The pinnacle of comfort with a separate living area and a panoramic view.",
+      "size": "40 m²",
+      "guests": "3 persons",
+      "beds": "1 King-size + sofa"
+    }
+  },
+  "amenities": {
+    "tag": "Service",
+    "title": "Exceptional Comfort",
+    "desc": "At Astor Hotel & Spa, we strive to provide every guest with the highest level of personalized service. Our infrastructure is designed to make you feel at home while enjoying all the benefits of a premium hotel.",
+    "wifi": { "title": "Free Wi-Fi", "desc": "High-speed internet in all areas." },
+    "spa": { "title": "Spa & Sauna", "desc": "Hammam, sauna and indoor pool for relaxation." },
+    "breakfast": { "title": "Breakfast", "desc": "Exquisite breakfast directly to your room upon request." },
+    "parking": { "title": "Parking", "desc": "Free secure private parking." },
+    "security": { "title": "Security", "desc": "24/7 security and video surveillance." },
+    "bar": { "title": "Bar & Coffee", "desc": "Cozy bar with the best drinks and snacks." }
+  },
+  "contact": {
+    "tag": "Contact",
+    "title": "Get in touch",
+    "address_label": "Address",
+    "address_value": "186 Kurenkeeva St, Bishkek, Kyrgyzstan",
+    "phone_label": "Phone",
+    "email_label": "E-mail",
+    "hours_label": "Opening Hours",
+    "hours_reception": "Reception: 24/7",
+    "hours_spa": "Spa Center: 09:00 - 22:00",
+    "map_title": "Find us on map",
+    "map_desc": "We are located in a quiet city center, providing easy access to all important points of Bishkek.",
+    "open_map": "Open in Google Maps"
+  },
+  "footer": {
+    "desc": "Elegance and comfort in the heart of Bishkek. We create unforgettable experiences for every guest.",
+    "nav_title": "Navigation",
+    "contact_title": "Contact",
+    "subscribe_title": "Newsletter",
+    "subscribe_desc": "Subscribe to our news and exclusive offers.",
+    "subscribe_placeholder": "E-mail",
+    "subscribe_btn": "OK"
+  },
+  "booking": {
+    "submit": "Confirm Booking",
+    "success_title": "Thank You!",
+    "success_message": "Your request has been received. Our manager will contact you shortly for confirmation.",
+    "select_room": "Select Room"
+  }
+}
